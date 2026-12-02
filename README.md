@@ -144,7 +144,3 @@ Los archivos `.env*` están excluidos por `.gitignore`, salvo `.env.example`.
 - React Hook Form y Zod gestionan formularios y validaciones.
 - React Router define rutas públicas, protegidas y autorizadas por rol mediante layouts y guards.
 - Los tokens CSS expuestos a Tailwind evitan repetir decisiones visuales en JSX.
-
-## Licencia
-
-[COMPLETAR]
