@@ -10,7 +10,7 @@ Gestor integral de RR.HH. y operaciones para obras civiles. Este repositorio con
 | --- | --- |
 | Landing | https://labortrack-landing.vercel.app/ |
 | Aplicación | https://labortrack-frontend.vercel.app/ |
-| Repositorio del backend | [COMPLETAR] |
+| Repositorio del backend | (https://github.com/labortrack/Labortrack-backend) |
 
 ## Qué hace
 
